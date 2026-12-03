@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.surge/
+docs/build.log
